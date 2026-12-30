@@ -5,8 +5,8 @@ A .NET 10 console sample using TX Text Control .NET Server. Convert DOCX directl
 ## Requirements
 
 - .NET 10 SDK, x64. Built and exercised on Windows with SDK 10.0.303.
-- Official TXTextControl.TextControl.Core.SDK 34.0.5 from your authorized Text Control NuGet source. Resolved document engine assembly: 34.0.1900.500.
-- An appropriate licensed or trial setup. PDF/A export requires Enterprise-capable licensing. Production deployments require applicable runtime licensing. The official feed supplies licensed package contents during restore; no license key belongs in this code or source repository.
+- Official TXTextControl.TextControl.Core.SDK 34.0.5 from the private NuGet feed. Resolved document engine assembly: 34.0.1900.500.
+- A licensed or trial TX Text Control .NET Server setup. Production deployments require applicable runtime licensing. The private NuGet feed supplies licensed package contents during restore; no license key belongs in this code or source repository.
 - The Core engine supports Windows and Linux; this repository's execution and validation evidence is from Windows x64. Follow the platform's native prerequisites when deploying elsewhere.
 - Install/deploy the embeddable fonts your sources require. The fictional documents use Lato, available in the tested deployment. This repository does not redistribute font or proprietary runtime binaries.
 
