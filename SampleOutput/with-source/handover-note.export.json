@@ -1,0 +1,15 @@
+{
+  "InputFile": "handover-note.docx",
+  "OutputFile": "handover-note.pdf",
+  "RequestedProfile": "PDF/A-3a",
+  "ExportStatus": "Exported; independent PDF/A validation pending",
+  "Pages": 1,
+  "Bytes": 38925,
+  "SourceSha256": "5c03cab721a05d82655656ae7003488ea27b984d78c48d7db18635c8a7760a6f",
+  "PdfSha256": "1ec6ceda22fc5c0e2f49b703c0680820c88512da3a611291b9b756884a7d13d0",
+  "Attachments": [
+    "handover-note.docx",
+    "provenance.json"
+  ],
+  "EngineAssembly": "TXTextControl.Server.Core, Version=34.0.200.500, Culture=neutral, PublicKeyToken=6b83fe9a75cfb638"
+}

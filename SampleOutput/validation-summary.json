@@ -1,0 +1,42 @@
+[
+  {
+    "file": "plain/engineering-record.pdf",
+    "pages": 2,
+    "attachments": 0,
+    "status": "PASS",
+    "passedRules": "155",
+    "failedRules": "0",
+    "passedChecks": "20654",
+    "failedChecks": "0"
+  },
+  {
+    "file": "plain/handover-note.pdf",
+    "pages": 1,
+    "attachments": 0,
+    "status": "PASS",
+    "passedRules": "155",
+    "failedRules": "0",
+    "passedChecks": "7620",
+    "failedChecks": "0"
+  },
+  {
+    "file": "with-source/engineering-record.pdf",
+    "pages": 2,
+    "attachments": 2,
+    "status": "PASS",
+    "passedRules": "155",
+    "failedRules": "0",
+    "passedChecks": "20812",
+    "failedChecks": "0"
+  },
+  {
+    "file": "with-source/handover-note.pdf",
+    "pages": 1,
+    "attachments": 2,
+    "status": "PASS",
+    "passedRules": "155",
+    "failedRules": "0",
+    "passedChecks": "7778",
+    "failedChecks": "0"
+  }
+]

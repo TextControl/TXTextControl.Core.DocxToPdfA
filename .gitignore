@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+ArchiveOutput/
+WorkflowOutput/
+*.user
+*.suo
+*.license
+*.lic

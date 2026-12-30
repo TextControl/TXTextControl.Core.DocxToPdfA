@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "TXTextControl.TextControl.Core.SDK": {
+        "type": "Direct",
+        "requested": "[34.0.5, )",
+        "resolved": "34.0.5",
+        "contentHash": "nHbbbmXoo+oRiZehVpEUnh1IYHcxNpbUQUVWL7cS4VuezqcUb9UiU5BPC8uZ5ocPYviOp1FgquYC1aaywBn3hA=="
+      }
+    }
+  }
+}

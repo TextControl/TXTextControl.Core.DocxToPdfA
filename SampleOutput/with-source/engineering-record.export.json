@@ -1,0 +1,15 @@
+{
+  "InputFile": "engineering-record.docx",
+  "OutputFile": "engineering-record.pdf",
+  "RequestedProfile": "PDF/A-3a",
+  "ExportStatus": "Exported; independent PDF/A validation pending",
+  "Pages": 2,
+  "Bytes": 49406,
+  "SourceSha256": "b4871fc414007bedcb1b7d1a90edbc1ce44c8935bed91a8630d2c4b8b3e3d491",
+  "PdfSha256": "09d8b3d879eafeae22b1b268b778802c9081cecd2e124aaef656638a9eb49f99",
+  "Attachments": [
+    "engineering-record.docx",
+    "provenance.json"
+  ],
+  "EngineAssembly": "TXTextControl.Server.Core, Version=34.0.200.500, Culture=neutral, PublicKeyToken=6b83fe9a75cfb638"
+}
